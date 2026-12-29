@@ -127,18 +127,20 @@
 </div>
 </details>
 </article>
-<article><p class="period">Aug 2026</p><h3>AMET 2026 Autonomous Hackathon</h3>
+<article id="gear-reducer"><p class="period">Nov – Dec 2026 · Machine Element Design team project</p><h3>Two-Stage Helical Gear Reducer Design</h3>
 <ul>
-<li>Aligned LiDAR odometry with the RDDF map in ROS 2 and published the corrected vehicle pose for path planning and RViz visualization.</li>
+<li>Co-designed a two-stage helical reducer for 7 kW output and a design speed reduction from 2,000 to 653 rpm.</li>
+<li>Checked shaft fatigue and bearing life under gear loads. Minimum calculated L<sub>10</sub> life was 19,247 hours.</li>
 </ul>
 <details class="project-details">
-<summary aria-label="View methods and demonstrations for AMET 2026 Autonomous Hackathon">View methods &amp; demonstrations</summary>
+<summary aria-label="View CAD and design checks for the two-stage helical gear reducer">View CAD &amp; design checks</summary>
 <ul>
-<li>Applied a 90° yaw correction and an offset from the RDDF route origin. Published the aligned pose and matching map-to-LiDAR transform.</li>
+<li>Used a 20-tooth pinion and a 35-tooth gear in each stage. Selected a 3 mm normal module to provide clearance between adjacent bearings.</li>
+<li>Checked component clearances and gear meshing in CAD. The calculated bearing lives exceeded the course requirement of 15,000 hours.</li>
 </ul>
 <figure class="project-demo">
-<img loading="lazy" decoding="async" src="./media/AMET2026.gif" alt="Small autonomous vehicle driving on the COEX track">
-<figcaption>Competition footage from Team-Stier</figcaption>
+<a href="./media/helical-gear-reducer-internals.png"><img loading="lazy" decoding="async" src="./media/helical-gear-reducer-internals.png" alt="CAD model showing both helical gear stages and the six bearings on the input, intermediate, and output shafts" width="1100" height="898"></a>
+<figcaption>Internal CAD view of the three-shaft reducer, showing the two gear stages and two bearings per shaft.</figcaption>
 </figure>
 </details>
 </article>
